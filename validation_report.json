@@ -1,0 +1,46 @@
+[
+  {
+    "horizon": "0.5 year",
+    "n_ho": 314,
+    "events_ho": 106,
+    "auc": 0.8267,
+    "benchmark_auc": 0.827,
+    "auprc": 0.7352,
+    "brier": 0.1594,
+    "cfg": "(3, 0.05, 200)",
+    "n_features": 40
+  },
+  {
+    "horizon": "1 year",
+    "n_ho": 256,
+    "events_ho": 72,
+    "auc": 0.8225,
+    "benchmark_auc": 0.83,
+    "auprc": 0.6494,
+    "brier": 0.1545,
+    "cfg": "(5, 0.1, 200)",
+    "n_features": 55
+  },
+  {
+    "horizon": "2 years",
+    "n_ho": 214,
+    "events_ho": 53,
+    "auc": 0.8625,
+    "benchmark_auc": 0.868,
+    "auprc": 0.665,
+    "brier": 0.1403,
+    "cfg": "(3, 0.05, 200)",
+    "n_features": 55
+  },
+  {
+    "horizon": "3 years",
+    "n_ho": 195,
+    "events_ho": 46,
+    "auc": 0.8404,
+    "benchmark_auc": 0.847,
+    "auprc": 0.5623,
+    "brier": 0.1417,
+    "cfg": "(5, 0.05, 100)",
+    "n_features": 55
+  }
+]
